@@ -60,6 +60,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [MAVLink](https://mavlink.io/en/) – Micro Air Vehicle communication protocol used in most open-source drone systems.
 - [DroneCAN](https://dronecan.github.io/) – Open standard for UAV sensor and component communication.
 - [OpenLRSng](https://github.com/openLRSng/openLRSng) – Open-source long-range telemetry firmware.
+- [MurmurLRS](https://github.com/PotatoSpudowski/MurmurLRS) – Encrypted ExpressLRS fork with Ascon-128 packet encryption and keyed frequency hopping.
 
 ## Hardware Projects
 
