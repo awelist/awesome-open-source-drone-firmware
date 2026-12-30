@@ -51,18 +51,22 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [AirSim](https://github.com/microsoft/AirSim) – Open-source drone simulator by Microsoft, based on Unreal Engine.
 - [RotorS](https://github.com/ethz-asl/rotors_simulator) – MAV simulation framework from ETH Zurich.
 - [Dronecode SDK](https://github.com/mavlink/MAVSDK) – MAVLink SDK for simulation and development.
+- [flightcheck](https://github.com/mealadev/flightcheck) – Automated diagnostics for vibration, EKF innovations, and voltage sag.
 
 ## Sensors & Telemetry
 
 - [MAVLink](https://mavlink.io/en/) – Micro Air Vehicle communication protocol used in most open-source drone systems.
 - [DroneCAN](https://dronecan.github.io/) – Open standard for UAV sensor and component communication.
 - [OpenLRSng](https://github.com/openLRSng/openLRSng) – Open-source long-range telemetry firmware.
+- [uloghaul](https://github.com/mealadev/uloghaul) – Automated MAVLink FTP flight log downloader and ingest pipeline for PX4 and ArduPilot.
+- [meala-rs](https://github.com/mealadev/meala-rs) – Rust telemetry and flight-log parsing library for edge and tooling workflows.
 
 ## Hardware Projects
 
 - [PX4 Autopilot Hardware](https://docs.px4.io/main/en/getting_started/pixhawk.html) – Supported boards for PX4 firmware.
 - [ArduPilot Hardware](https://ardupilot.org/copter/docs/common-autopilots.html) – Flight controllers compatible with ArduPilot firmware.
 - [DIY Drones](http://diydrones.com/) – Community and projects around DIY drone building.
+- [paramc](https://github.com/mealadev/paramc) – Declarative UAV parameter compiler and CI validator for ArduPilot and PX4 profiles.
 
 ## Learning & Community
 
@@ -76,6 +80,8 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Awesome Robotics](https://github.com/awelist/awesome-robotics) – Robotics tools, frameworks, and resources.
 - [Awesome Aerospace Engineering](https://github.com/awelist/awesome-aerospace-engineering) – Aerospace engineering tools and projects.
 - [Awesome IoT](https://github.com/awelist/awesome-iot) – Internet of Things resources and tools.
+- [Awesome Flight Log Analysis](https://github.com/awelist/awesome-flight-log-analysis) – Flight telemetry ingestion and post-flight analysis tools.
+- [Awesome UAV Autonomy](https://github.com/awelist/awesome-uav-autonomy) – Autonomy stacks, planning, and safety systems.
 
 ## Contribute
 
